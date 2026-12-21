@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.3]
+### Fixed
+- basesMask was dropped from the samplesheet unless it started with an uppercase Y
+- basesMask is converted to BCL Convert OverrideCycles format (uppercase, ';' separators); '*' is expanded to explicit cycle counts using the run's RunInfo.xml
+- added disk runtime attribute
+
 ## [1.0.2]
 ### Changed
 - SLURM-specific adjustments: path to the test folder had to change /oicr/data/archive -> /.mounts/labs/prod/

@@ -59,7 +59,8 @@ workflow bclconvert {
      input:
       sample = object{name: sampleName, barcodes: barcodes},
       lanes = lanes,
-      basesMask = basesMask
+      basesMask = basesMask,
+      runFolder = runDirectory
   }
 
   if (mode == "hpc") {
@@ -102,6 +103,7 @@ task buildSamplesheet{
     Sample sample
     Array[Int]? lanes
     String? basesMask
+    String runFolder
     String modules = "bclconvert-scripts/1.1"
     String samplesheetScript = "$BCLCONVERT_SCRIPTS_ROOT/bin/buildSamplesheet.py"
     Int memory = 4
@@ -113,13 +115,14 @@ task buildSamplesheet{
     samplesheetScript: "Script for generating sample sheet"
     lanes: "Lanes to extract"
     basesMask: "An Illumina bases mask string to use. If absent, the one written by the instrument will be used"
+    runFolder: "Illumina run directory; its RunInfo.xml is used to expand '*' in basesMask"
     memory: "Memory allocated for running this task"
     modules: "Modules for running bclconvert task"
     timeout: "Timeout for building a samplesheet"
   }
 
   command <<<
-    python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}"
+    python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}" -r "~{runFolder}/RunInfo.xml"
   >>>
 
   runtime {
@@ -147,6 +150,7 @@ task runBclconvertHpc {
     Int fastqCompressionLevel = 1
     Int timeout = 40
     Int memory = 32
+    Int disk = 100
     String modules = "bclconvert/4.2.7-2"
     String? additionalParameters
   }
@@ -161,6 +165,7 @@ task runBclconvertHpc {
     fastqCompressionLevel: "Fastq compression level"
     timeout: "Timeout for this task"
     memory: "Memory allocated for running this task"
+    disk: "The disk space in GB allocated for the BCLCONVERT HPC"
     modules: "Modules for running bclconvert task"
     additionalParameters: "Pass parameters which were not exposed"
   }
@@ -183,6 +188,7 @@ task runBclconvertHpc {
       memory: "~{memory}G"
       modules: "~{modules}"
       timeout: "~{timeout}"
+      disk: "~{disk}G"
   }
   
   output { 

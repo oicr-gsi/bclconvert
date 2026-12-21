@@ -32,7 +32,7 @@ Parameter|Value|Description
 Parameter|Value|Default|Description
 ---|---|---|---
 `lanes`|Array[Int]|[]|Extract reads only for specified lanes
-`basesMask`|String?|None|An Illumina bases mask string to use. If absent, the one written by the instrument will be used.
+`basesMask`|String?|None|An Illumina bases mask string to use. If absent, the one written by the instrument will be used. Accepts bcl2fastq (y151,i8n*,i8n*,y151) or BCL Convert (Y151;I8N2;I8N2;Y151) style; '*' is expanded using RunInfo.xml.
 `mismatches`|Int|1|Number of mismatches to allow in the barcodes (usually, 1)
 
 
@@ -84,7 +84,7 @@ This section lists commands run by bclconvert workflow
 This step creates a csv file with sample and barcode information. Required for bclconvert task
  
 ```
-   python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}"
+   python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}" -r "~{runFolder}/RunInfo.xml"
 ```
  
 ### Run bclconvert in HPC mode
