@@ -104,7 +104,7 @@ task buildSamplesheet{
     Array[Int]? lanes
     String? basesMask
     String runFolder
-    String modules = "bclconvert-scripts/1.1"
+    String modules = "bclconvert-scripts/1.2"
     String samplesheetScript = "$BCLCONVERT_SCRIPTS_ROOT/bin/buildSamplesheet.py"
     Int memory = 4
     Int timeout = 2
