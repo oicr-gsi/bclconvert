@@ -184,7 +184,7 @@
           "type": "EXTERNAL"
        },
        "bclconvert.dragenBinPath": "/opt/dragen/4.5.4/bin/",
-       "bclconvert.lanes": null,
+       "bclconvert.lanes": [1],
        "bclconvert.mismatches": 1,
        "bclconvert.basesMask": "y151,i8n*,i8n*,y151",
        "bclconvert.mode": "hpc",
