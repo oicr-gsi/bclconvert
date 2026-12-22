@@ -225,12 +225,12 @@
         "write_to_cache": false,
         "read_from_cache": false
       },
-      "id": "MiSeqTile240108_ONESAMPLE_M",
+      "id": "MiSeqTile261221_GSICAPBENCH",
       "metadata": {
          "bclconvert.fastq_read1": {
                "contents": [
                    {
-                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile240108_ONESAMPLE_M_@JENKINSID@"
+                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile261221_GSICAPBENCH_@JENKINSID@"
                    }
                ],
                "type": "ALL"
@@ -238,7 +238,7 @@
          "bclconvert.fastq_read2": {
                "contents": [
                    {
-                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile240108_ONESAMPLE_@JENKINSID@"
+                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile261221_GSICAPBENCH_@JENKINSID@"
                    }
                ],
                "type": "ALL"
@@ -248,7 +248,7 @@
            {
             "metrics_calculate": "@CHECKOUT@/tests/calculate.sh",
             "metrics_compare": "@CHECKOUT@/tests/compare.sh",
-            "output_metrics": "/.mounts/labs/gsi/testdata/bclconvert/output_metrics/MiSeqTile240108_ONESAMPLE_M.metrics",
+            "output_metrics": "/.mounts/labs/gsi/testdata/bclconvert/output_metrics/MiSeqTile261221_GSICAPBENCH.metrics",
             "type": "script"
            }
         ]
