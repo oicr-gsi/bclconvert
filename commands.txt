@@ -8,7 +8,7 @@ This section lists commands run by bclconvert workflow
 This step creates a csv file with sample and barcode information. Required for bclconvert task
 
 ```
-    python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}"
+    python3 ~{samplesheetScript} -i "~{write_json(sample)}" -m "~{basesMask}" -l "~{sep=',' lanes}" -r "~{runFolder}/RunInfo.xml"
 ```
 
 ### Run bclconvert in HPC mode

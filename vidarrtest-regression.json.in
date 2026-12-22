@@ -39,6 +39,7 @@
        "bclconvert.runBclconvertHpc.noLaneSplitting": true,
        "bclconvert.runBclconvertHpc.runName": null,
        "bclconvert.runBclconvertHpc.timeout": null,
+       "bclconvert.runBclconvertHpc.disk": null,
        "bclconvert.runBclconvertDragen.additionalParameters": null,
        "bclconvert.runBclconvertDragen.bclconvertScript": null,
        "bclconvert.runBclconvertDragen.firstTileOnly": false,
@@ -123,6 +124,7 @@
        "bclconvert.runBclconvertHpc.noLaneSplitting": true,
        "bclconvert.runBclconvertHpc.runName": null,
        "bclconvert.runBclconvertHpc.timeout": null,
+       "bclconvert.runBclconvertHpc.disk": null,
        "bclconvert.runBclconvertDragen.additionalParameters": null,
        "bclconvert.runBclconvertDragen.bclconvertScript": null,
        "bclconvert.runBclconvertDragen.firstTileOnly": false,
@@ -167,6 +169,91 @@
         ]
     
   },
+  { 
+    "arguments": {
+       "bclconvert.runDirectory": {
+          "contents": {
+            "configuration": "/.mounts/labs/prod/archive/benchmarking/GSICAPBENCH/210414_M06816_0136_000000000-JHTN9",
+            "externalIds": [
+              {
+                "id": "TEST",
+                "provider": "TEST"
+              }
+            ]
+          },
+          "type": "EXTERNAL"
+       },
+       "bclconvert.dragenBinPath": "/opt/dragen/4.5.4/bin/",
+       "bclconvert.lanes": [1],
+       "bclconvert.mismatches": 1,
+       "bclconvert.basesMask": "y151,i8n*,i8n*,y151",
+       "bclconvert.mode": "hpc",
+       "bclconvert.sampleName": "GSICAPBENCH_1248_Lv_M_PE_333_WT",
+       "bclconvert.barcodes": ["TCCGCGAA-AGGCGAAG"],
+       "bclconvert.buildSamplesheet.memory": null,
+       "bclconvert.buildSamplesheet.modules": null,
+       "bclconvert.buildSamplesheet.samplesheetScript": null,
+       "bclconvert.buildSamplesheet.timeout": null,
+       "bclconvert.postprocessResults.bclconvertScript": null,
+       "bclconvert.postprocessResults.memory": null,
+       "bclconvert.postprocessResults.modules": null,
+       "bclconvert.postprocessResults.runName": null,
+       "bclconvert.postprocessResults.timeout": null,
+       "bclconvert.runBclconvertHpc.additionalParameters": null,
+       "bclconvert.runBclconvertHpc.bclconvertScript": null,
+       "bclconvert.runBclconvertHpc.firstTileOnly": null,
+       "bclconvert.runBclconvertHpc.fastqCompressionLevel": null,
+       "bclconvert.runBclconvertHpc.fastqCompression": null,
+       "bclconvert.runBclconvertHpc.memory": null,
+       "bclconvert.runBclconvertHpc.modules": null,
+       "bclconvert.runBclconvertHpc.noLaneSplitting": null,
+       "bclconvert.runBclconvertHpc.runName": null,
+       "bclconvert.runBclconvertHpc.timeout": null,
+       "bclconvert.runBclconvertHpc.disk": null,
+       "bclconvert.runBclconvertDragen.additionalParameters": null,
+       "bclconvert.runBclconvertDragen.bclconvertScript": null,
+       "bclconvert.runBclconvertDragen.firstTileOnly": null,
+       "bclconvert.runBclconvertDragen.fastqCompressionLevel": null,
+       "bclconvert.runBclconvertDragen.fastqCompression": null,
+       "bclconvert.runBclconvertDragen.memory": null,
+       "bclconvert.runBclconvertDragen.noLaneSplitting": null,
+       "bclconvert.runBclconvertDragen.runName": null,
+       "bclconvert.runBclconvertDragen.timeout": null
+      },
+      "description": "Miseq Test, the barcodes lengths don't match the cycles in RunInfo.xml",
+      "engineArguments": {
+        "write_to_cache": false,
+        "read_from_cache": false
+      },
+      "id": "MiSeqTile261221_GSICAPBENCH",
+      "metadata": {
+         "bclconvert.fastq_read1": {
+               "contents": [
+                   {
+                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile261221_GSICAPBENCH_@JENKINSID@"
+                   }
+               ],
+               "type": "ALL"
+         },
+         "bclconvert.fastq_read2": {
+               "contents": [
+                   {
+                       "outputDirectory": "@SCRATCH@/@DATE@_Workflow_bclconvert_MiSeqTile261221_GSICAPBENCH_@JENKINSID@"
+                   }
+               ],
+               "type": "ALL"
+         }
+       },
+       "validators": [
+           {
+            "metrics_calculate": "@CHECKOUT@/tests/calculate.sh",
+            "metrics_compare": "@CHECKOUT@/tests/compare.sh",
+            "output_metrics": "/.mounts/labs/gsi/testdata/bclconvert/output_metrics/MiSeqTile261221_GSICAPBENCH.metrics",
+            "type": "script"
+           }
+        ]
+    
+  },  
   {
     "arguments": {
        "bclconvert.runDirectory": {
@@ -204,6 +291,7 @@
        "bclconvert.runBclconvertHpc.fastqCompression": "gzip",
        "bclconvert.runBclconvertHpc.memory": null,
        "bclconvert.runBclconvertHpc.modules": null,
+       "bclconvert.runBclconvertHpc.disk": null,
        "bclconvert.runBclconvertHpc.noLaneSplitting": true,
        "bclconvert.runBclconvertHpc.runName": null,
        "bclconvert.runBclconvertHpc.timeout": null,
@@ -291,6 +379,7 @@
        "bclconvert.runBclconvertHpc.noLaneSplitting": true,
        "bclconvert.runBclconvertHpc.runName": null,
        "bclconvert.runBclconvertHpc.timeout": null,
+       "bclconvert.runBclconvertHpc.disk": null,
        "bclconvert.runBclconvertDragen.additionalParameters": null,
        "bclconvert.runBclconvertDragen.bclconvertScript": null,
        "bclconvert.runBclconvertDragen.firstTileOnly": false,
@@ -333,6 +422,5 @@
             "type": "script"
            }
         ]
-    
-  }
+  } 
 ]
