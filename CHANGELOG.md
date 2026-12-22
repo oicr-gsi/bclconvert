@@ -6,8 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.3]
 ### Fixed
+- [GBS-7653](https://jira.oicr.on.ca/browse/GBS-7653)
 - basesMask was dropped from the samplesheet unless it started with an uppercase Y
 - basesMask is converted to BCL Convert OverrideCycles format (uppercase, ';' separators); '*' is expanded to explicit cycle counts using the run's RunInfo.xml
+### Added
 - added disk runtime attribute
 
 ## [1.0.2]
