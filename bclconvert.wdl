@@ -268,7 +268,7 @@ task postprocessResults {
     File fastqList
     File demultiplexStats
     Array[File]+ fastqs
-    String modules = "bclconvert-scripts/1.1"
+    String modules = "bclconvert-scripts/1.2"
     String bclconvertScript = "$BCLCONVERT_SCRIPTS_ROOT/bin/runBclconvert.py"
     Int timeout = 12
     Int memory = 8
